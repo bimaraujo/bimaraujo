@@ -1,42 +1,40 @@
-# 👋 Olá, eu sou o Fábio Laurindo Araujo!
+### 👋 Olá, eu sou o Fábio Laurindo Araújo
 
-Sou desenvolvedor Front-End apaixonado por criar experiências digitais incríveis utilizando **HTML**, **CSS** e **JavaScript**.
+**Especialista em Automação de Processos e Inteligência Artificial**, unindo mais de uma década de rigor operacional no setor público à orquestração de fluxos complexos com IA. Transformo problemas manuais e repetitivos em sistemas automatizados, escaláveis e prontos para produção.
 
-## 🚀 Projetos em destaque
-
- - [Projeto Refrizão] (https://github.com/bimaraujo/refrizao): Meu projeto favorito! Confira como utilizei minhas habilidades para criar soluções criativas e funcionais.
-  
- - [Projeto Irmaos Mario] (https://github.com/bimaraujo/irmaos-mario): Uma homenagem divertida aos clássicos dos games, desenvolvida com foco em interatividade e design.
-  
- - [Projeto Laurindo´s Café] (https://github.com/bimaraujo/Projeto-Laurindos-Cafe.git):Landing page de uma cafeteria, com design moderno e totalmente responsivo.
-
-
-## 💡 Sobre mim
-
-Transitei da área da saúde para programação, acreditando que nunca é tarde para aprender algo novo e transformar vidas (inclusive a própria!).  
-**"Se você está mudando de carreira, lembre-se: a coragem de começar é o primeiro passo para criar novas oportunidades."**
-
-## ✨ Tecnologias
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html-logo"/>
-<img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white" alt="css-logo"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript-logo"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react-logo"/>
+Transitei da área de gestão pública/saúde para tecnologia — e uso essa bagagem de compliance, dados sensíveis e liderança sob pressão como diferencial na hora de desenhar automações que realmente funcionam no mundo real, não só na teoria.
 
 ---
-Sinta-se à vontade para explorar meus repositórios e acompanhar meu desenvolvimento!
+
+### 🚀 Projetos em destaque
+
+- **[Agente Financeiro via WhatsApp](https://github.com/bimaraujo/agente-financeiro-whatsapp)** — Assistente de IA para controle financeiro pessoal, integrado ao WhatsApp via Evolution API, com registro automático de despesas em Google Sheets e respostas geradas por LLM (Gemini/OpenRouter).
+
+- **[Sofia — Atendente de IA para Clínica Estética](https://github.com/bimaraujo/sofia-atendente-clinica)** — Chatbot de atendimento via WhatsApp para clínica estética, com agendamento, triagem de dúvidas e respostas contextuais usando GPT-4.1-mini.
+
+- **[Projeto Refrizão](https://github.com/bimaraujo/refrizao)** — Projeto Front-End com HTML, CSS e JavaScript.
 
 ---
-### 📊 Minhas Estatísticas no GitHub🚀🚀🚀🚀
-![Estatísticas do Fábio](https://github-readme-stats.vercel.app/api?username=bimaraujo&show_icons=true&theme=dracula)
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=bimaraujo&layout=compact&theme=dracula)
+### 🤖 Automação Inteligente
+Soluções com **n8n** e **LLMs** (OpenAI, Claude, Gemini) para clínicas, escolas e pequenos negócios — reduzindo atendimento manual e escalando operações.
+
+### 🔌 Integração WhatsApp
+**Evolution API** integrada ao WhatsApp para automatizar comunicação, cobrança e suporte, eliminando gargalos operacionais.
+
+### 💻 Front-End & Dados
+Interfaces responsivas em **HTML5/CSS3/JavaScript**, com gestão de dados relacionais em **PostgreSQL** e **Supabase**.
 
 ---
-### 🚀 Gráfico de Contribuições Do Fábio
-![Fábio´s Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bimaraujo&theme=dracula)
 
-***
-### 🏆 Troféus do Fábio
-[![Fábio´s trophy](https://github-profile-trophy.vercel.app/?username=bimaraujo&theme=dracula&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+### ✨ Stack Tecnológico
 
+`n8n` · `Evolution API` · `OpenAI` · `Google Gemini` · `Claude` · `JavaScript` · `HTML5` · `CSS3` · `PostgreSQL` · `Supabase` · `Google Sheets API` · `Git/GitHub`
+
+---
+
+📍 Petrópolis, RJ — Brasil (aberto a remoto/híbrido)
+📫 araujolaurindo@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/fabio-laurindo-araujo)
+
+*Sinta-se à vontade para explorar meus repositórios e acompanhar meu desenvolvimento!*
