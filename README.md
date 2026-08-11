@@ -8,11 +8,11 @@ Transitei da área de gestão pública/saúde para tecnologia — e uso essa bag
 
 ### 🚀 Projetos em destaque
 
+- **[SIGVA — Sistema Integrado de Gestão de Vigilância Ambiental](https://github.com/bimaraujo/sigva-case-study)** — Plataforma completa de vigilância em saúde ambiental para uma prefeitura municipal (~15.000 linhas, React + Supabase + PWA offline-first), construída via Vibe Coding. Sistema real em produção, cobrindo dengue, PMCR, prontuário veterinário e relatórios multi-setoriais.
+
 - **[Agente Financeiro via WhatsApp](https://github.com/bimaraujo/agente-financeiro-whatsapp)** — Assistente de IA para controle financeiro pessoal, integrado ao WhatsApp via Evolution API, com registro automático de despesas em Google Sheets e respostas geradas por LLM (Gemini/OpenRouter).
 
 - **[Sofia — Atendente de IA para Clínica Estética](https://github.com/bimaraujo/sofia-atendente-clinica)** — Chatbot de atendimento via WhatsApp para clínica estética, com agendamento, triagem de dúvidas e respostas contextuais usando GPT-4.1-mini.
-
-- **[Projeto Refrizão](https://github.com/bimaraujo/refrizao)** — Projeto Front-End com HTML, CSS e JavaScript.
 
 ---
 
@@ -29,7 +29,7 @@ Interfaces responsivas em **HTML5/CSS3/JavaScript**, com gestão de dados relaci
 
 ### ✨ Stack Tecnológico
 
-`n8n` · `Evolution API` · `OpenAI` · `Google Gemini` · `Claude` · `JavaScript` · `HTML5` · `CSS3` · `PostgreSQL` · `Supabase` · `Google Sheets API` · `Git/GitHub`
+`n8n` · `Evolution API` · `OpenAI` · `Google Gemini` · `Claude` · `React` · `JavaScript` · `HTML5` · `CSS3` · `PostgreSQL` · `Supabase` · `Vercel` · `Google Sheets API` · `Git/GitHub`
 
 ---
 
