@@ -8,7 +8,7 @@ Transitei da área de gestão pública/saúde para tecnologia — e uso essa bag
 
 ### 🚀 Projetos em destaque
 
-- **[SIGVA — Sistema Integrado de Gestão de Vigilância Ambiental](https://github.com/bimaraujo/sigva-case-study)** — Plataforma completa de vigilância em saúde ambiental para uma prefeitura municipal (~15.000 linhas, React + Supabase + PWA offline-first), construída via Vibe Coding. Sistema real em produção, cobrindo dengue, PMCR, prontuário veterinário e relatórios multi-setoriais.
+- **[SIGVA — Sistema Integrado de Gestão de Vigilância Ambiental](https://github.com/bimaraujo/sigva-case-study)** — Plataforma completa de vigilância em saúde ambiental para uma prefeitura municipal (~16.000 linhas, React + Supabase + PWA offline-first), construída em parceria com Vibe Coding. Sistema real em produção, cobrindo controle de arbpoviroses, PMCR, prontuário veterinário, laboratório de entomologia e relatórios multi-setoriais.
 
 - **[Agente Financeiro via WhatsApp](https://github.com/bimaraujo/agente-financeiro-whatsapp)** — Assistente de IA para controle financeiro pessoal, integrado ao WhatsApp via Evolution API, com registro automático de despesas em Google Sheets e respostas geradas por LLM (Gemini/OpenRouter).
 
