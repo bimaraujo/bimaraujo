@@ -1,8 +1,6 @@
 ### 👋 Olá, eu sou o Fábio Laurindo Araújo
 
-**Especialista em Automação de Processos e Inteligência Artificial**, unindo mais de uma década de rigor operacional no setor público à orquestração de fluxos complexos com IA. Transformo problemas manuais e repetitivos em sistemas automatizados, escaláveis e prontos para produção.
-
-Transitei da área de gestão pública/saúde para tecnologia — e uso essa bagagem de compliance, dados sensíveis e liderança sob pressão como diferencial na hora de desenhar automações que realmente funcionam no mundo real, não só na teoria.
+****Especialista em Automação e IA.** Construo agentes de IA para WhatsApp e automações com n8n para pequenos negócios e para o setor público, usando desenvolvimento assistido por IA (Claude Code). Sou Técnico em Vigilância em Saúde na Prefeitura de Petrópolis desde 2012. Foi ali que nasceu meu maior projeto, o SIGVA, e é dessa experiência que vem meu foco: entender o trabalho manual de quem está na ponta e transformar em ferramenta que funciona no dia a dia.
 
 ---
 
